@@ -14,10 +14,11 @@ import org.example.auditoriapc.servicio.ServicioAgente;
 import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
 import java.nio.file.Path;
+import java.util.List;
 
 public class Main {
 
-    private static final String VERSION = "1.0";
+    private static final String VERSION = "1.2";
 
     public static void main(String[] args) {
         String modo = args.length > 0 ? args[0] : "--imprimir";
@@ -58,16 +59,17 @@ public class Main {
         Auditoria auditoria = new Auditor().auditar();
         String identificador = Identificador.de(auditoria);
 
+        List<String> macs = Identificador.macs(auditoria);
         JsonObject r = new ClienteApi(url)
-                .activar(args[2], identificador, auditoria.sistema().hostname(), VERSION);
+                .activar(args[2], identificador, auditoria.sistema().hostname(), VERSION, macs);
 
         Configuracion cfg = new Configuracion();
         cfg.apiUrl = url;
-        cfg.identificador = identificador;
+        // La API puede devolver un identificador distinto si el UUID ya lo usaba otra máquina
+        cfg.identificador = r.has("identificador") ? r.get("identificador").getAsString() : identificador;
         cfg.idAgente = r.get("id_agente").getAsInt();
         cfg.guardarToken(r.get("token").getAsString());
         cfg.guardar();
-        System.out.println("Agente activado. Configuración guardada en " + Configuracion.archivo());
     }
 
     private static void enviar() throws Exception {

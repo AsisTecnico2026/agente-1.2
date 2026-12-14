@@ -42,7 +42,7 @@ $mb = [math]::Round(((Get-ChildItem $payload -Recurse | Measure-Object Length -S
 Write-Host "Payload listo: $mb MB. Módulos: $modulos,$extra"
 
 # Compilar el instalador si Inno Setup está instalado
-$iscc = @("${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe", "$env:ProgramFiles\Inno Setup 6\ISCC.exe") |
+$iscc = @("${env:ProgramFiles}\Inno Setup 7\ISCC.exe", "$env:ProgramFiles\Inno Setup 7\ISCC.exe") |
         Where-Object { Test-Path $_ } | Select-Object -First 1
 if ($iscc) {
     & $iscc (Join-Path $aqui 'agente.iss')

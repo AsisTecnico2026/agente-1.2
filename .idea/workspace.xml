@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="ef19583a-4700-45b9-8c50-5a71040c6e88" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/untitled/src/main/java/org/example/auditoriapc/comunicacion/ClienteApi.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/untitled/src/main/java/org/example/auditoriapc/config/Configuracion.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/untitled/src/main/java/org/example/auditoriapc/recoleccion/Identificador.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/untitled/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/untitled/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/untitled/src/main/java/org/example/auditoriapc/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/untitled/src/main/java/org/example/auditoriapc/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/untitled/src/main/java/org/example/auditoriapc/recoleccion/ConversorApi.java" beforeDir="false" afterPath="$PROJECT_DIR$/untitled/src/main/java/org/example/auditoriapc/recoleccion/ConversorApi.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.5914364682038578" />
+      <entry key="MS500" value="2.545674965627479" />
+      <entry key="S2" value="2.8740099299692616" />
+      <entry key="S5" value="2.9836459360501744" />
+      <entry key="S10" value="3.3045655610303846" />
+      <entry key="S30" value="4.767171808741626" />
+      <entry key="S60" value="6.773951923904415" />
+      <entry key="M2" value="10.547248962323723" />
+      <entry key="M5" value="19.060856853508703" />
+      <entry key="M10" value="29.15338637301967" />
+      <entry key="M15" value="35.265520167505805" />
+      <entry key="M30" value="43.839232974411516" />
+      <entry key="H1" value="49.382725743456504" />
+      <entry key="H2" value="52.544126754654464" />
+      <entry key="H4" value="54.2334874567115" />
+      <entry key="D1" value="55.70006648719284" />
+      <entry key="W1" value="55.95701520390374" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="3.8857979777888814E-157" />
+      <entry key="S5" value="2.7276716329016843E-63" />
+      <entry key="S10" value="5.22271158776902E-32" />
+      <entry key="S30" value="3.737937319465864E-11" />
+      <entry key="S60" value="6.113867286313849E-6" />
+      <entry key="M2" value="0.0024726235634066566" />
+      <entry key="M5" value="0.09062816808391408" />
+      <entry key="M10" value="0.3010451263247988" />
+      <entry key="M15" value="0.449180678841559" />
+      <entry key="M30" value="0.6702094290903101" />
+      <entry key="H1" value="0.8186631963697346" />
+      <entry key="H2" value="0.9048000864112099" />
+      <entry key="H4" value="0.9512098014692706" />
+      <entry key="D1" value="0.9916978829544506" />
+      <entry key="W1" value="0.998809741554969" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.537226299813956" />
+      <entry key="MS500" value="2.5280907041865834" />
+      <entry key="S2" value="2.869033921518928" />
+      <entry key="S5" value="2.9815705588429995" />
+      <entry key="S10" value="3.303393872188132" />
+      <entry key="S30" value="4.766262533252129" />
+      <entry key="S60" value="6.7714742462495705" />
+      <entry key="M2" value="10.54566629569023" />
+      <entry key="M5" value="19.146986668153627" />
+      <entry key="M10" value="29.45033701298356" />
+      <entry key="M15" value="35.71120111771686" />
+      <entry key="M30" value="44.507142582960306" />
+      <entry key="H1" value="50.20005892983761" />
+      <entry key="H2" value="53.44821014965557" />
+      <entry key="H4" value="55.184325058105436" />
+      <entry key="D1" value="56.69170032829062" />
+      <entry key="W1" value="56.95581574629868" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 5,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3LbE8L39VsAwPMEvsP620k6iov9" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.Main.executor": "Run",
+    "Application.Unnamed.executor": "Run",
+    "Maven.auditoria-pc [clean].executor": "Run",
+    "Maven.auditoria-pc [compile].executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "main",
+    "junie.onboarding.icon.badge.shown": "true",
+    "kotlin-language-version-configured": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "preferences.pluginManager",
+    "to.speed.mode.migration.done": "true"
+  }
+}]]></component>
+  <component name="RunManager">
+    <configuration name="Main" type="Application" factoryName="Application" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="org.example.auditoriapc.Main" />
+      <module name="auditoria-pc" />
+      <option name="PROGRAM_PARAMETERS" value="--enviar http://172.24.181.250:4000/api JE3RW-ZSYLE-SEYP8-V5S24" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-a203e0a19954-intellij.indexing.shared.core-IU-262.10968.63" />
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.10968.63" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="ef19583a-4700-45b9-8c50-5a71040c6e88" name="Changes" comment="" />
+      <created>1793714212646</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1793714212646</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="XSLT-Support.FileAssociations.UIState">
+    <expand />
+    <select />
+  </component>
+</project>

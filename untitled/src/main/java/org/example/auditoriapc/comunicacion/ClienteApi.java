@@ -21,6 +21,7 @@ import java.security.KeyStore;
 import java.security.cert.Certificate;
 import java.security.cert.CertificateFactory;
 import java.time.Duration;
+import com.google.gson.JsonArray;
 
 public class ClienteApi {
 
@@ -93,13 +94,17 @@ public class ClienteApi {
         return p;
     }
 
-    public JsonObject activar(String clave, String identificador, String nombrePc, String version)
+    public JsonObject activar(String clave, String identificador, String nombrePc, String version,
+                              java.util.List<String> macs)
             throws IOException, InterruptedException, ApiException {
         JsonObject cuerpo = new JsonObject();
         cuerpo.addProperty("clave", clave);
         cuerpo.addProperty("identificador", identificador);
         cuerpo.addProperty("nombre_pc", nombrePc);
         cuerpo.addProperty("version_agente", version);
+        JsonArray lista = new JsonArray();
+        macs.forEach(lista::add);
+        cuerpo.add("macs", lista);
         return enviar("/agente/activar", cuerpo, null);
     }
 

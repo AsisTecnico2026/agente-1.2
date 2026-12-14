@@ -21,6 +21,7 @@ public class ConversorApi {
         raiz.addProperty("nombre_equipo", nombrePrincipal(a));
         raiz.addProperty("identificador", Identificador.de(a));
         raiz.addProperty("tipo", a.placa().esPortatil() ? "Laptop" : "Desktop");
+        raiz.addProperty("marcar_faltantes", true);
         raiz.addProperty("fecha_auditoria", a.fecha());
         raiz.add("sistema", sistema(a));
 

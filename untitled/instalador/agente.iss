@@ -1,5 +1,5 @@
 #define NombreApp "SFMantto Agente"
-#define Version "1.0"
+#define Version "1.2"
 
 [Setup]
 ; No cambies este identificador: así una versión nueva reemplaza a la anterior

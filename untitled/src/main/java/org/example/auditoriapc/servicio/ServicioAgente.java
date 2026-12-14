@@ -72,7 +72,8 @@ public class ServicioAgente {
                     ultimaAuditoria = System.currentTimeMillis();
                     Registro.escribir("Auditoría enviada (" + motivo + "): "
                             + r.get("creados").getAsInt() + " piezas nuevas, "
-                            + r.get("actualizados").getAsInt() + " actualizadas"
+                            + r.get("actualizados").getAsInt() + " actualizadas, "
+                            + r.get("dados_de_baja").getAsInt() + " dadas de baja"
                             + (r.get("equipo_nuevo").getAsBoolean() ? ". Equipo nuevo registrado." : "."));
                 }
                 ultimoUsuario = usuarioActual;
